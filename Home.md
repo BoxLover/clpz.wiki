@@ -142,7 +142,7 @@ Para poder explicar debidamente el código es necesario hacer unas aclaraciones.
    * Una cuadrículo 3x3 no puede tener ningún valor repetido (9 celdad)
 En las estructurar mencionadas, siempre se está tratando el mismo problema. Tenemos que rellenar 9 celdas con un valor diferente en cada una, lo única es como esta estructurada las 9 celdas en el tablero. Empezamos con el código:
 
-   sudoku(Rows) :-
+      sudoku(Rows) :-
            length(Rows, 9),
            maplist(same_length(Rows), Rows),
            append(Rows, Vs), Vs ins 1..9,
