@@ -6,5 +6,5 @@
 # Sudoku
    * Función sudoku
    * Explicando el código
-   * Función blocks()
+   * Función blocks
 # Ejemplo práctico
