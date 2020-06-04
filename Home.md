@@ -197,7 +197,7 @@ Especificamos que Rows es igual a nueve listas (que son las filas), y la introdu
 
 ### Función blocks(R1,R2,R3)
 
-Es cierto si los 3 primeros valores de R1, R2 y R3 unifican con una lista de valores diferentes.
+Es cierto si los 3 primeros valores de las listas R1, R2 y R3 unifican con una lista de valores diferentes.
 
       blocks([], [], []).
       blocks([N1,N2,N3|Ns1], 
