@@ -1,5 +1,5 @@
 # Introducción
-Vamos a explicar como esta implementado el código usado para resolver sudokus. Pero antes es necesario explicar como funciona la librería CLPZ
+Vamos a explicar como esta implementado el código usado para resolver sudokus del usuario de github triska. Pero antes es necesario explicar como funciona la librería CLPZ
 
 ## Librería CLPZ
 Es una librería que nos permitirá hacer operaciones aritméticas. Esta integrada en prolog con el nombre clpfd. Para usarla usaremos la sentencia: ":- use_module(library(clpfd))." o ":- use_module(library(clpz))."
