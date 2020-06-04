@@ -142,10 +142,10 @@ Para poder explicar debidamente el código es necesario hacer unas aclaraciones.
    * Una cuadrículo 3x3 no puede tener ningún valor repetido (9 celdad)
 En las estructurar mencionadas, siempre se está tratando el mismo problema. Tenemos que rellenar 9 celdas con un valor diferente en cada una, lo única es como esta estructurada las 9 celdas en el tablero. Empezamos con el código:
 
-      sudoku(Rows) :-
-              length(Rows, 9),
-              maplist(same_length(Rows), Rows),
-              append(Rows, Vs), Vs ins 1..9,
+   sudoku(Rows) :-
+           length(Rows, 9),
+           maplist(same_length(Rows), Rows),
+           append(Rows, Vs), Vs ins 1..9,
 
 Cada Rows es una fila, la cúal debe tener una longitud de 9 celdas (length(Rows, 9)). Seguidamente, debemos darle algún valor a cada celda y para eso usamos (maplist(same_length(Rows), Rows)). Después, algo importante que debemos hacer es delimitar el número de posibles valores con los que va a trabajar Prolog. Con el objetivo de que pueda encontrar una solución mucho más rápido. Como los valores que usamos son del 1 al 9, tenemos que especificarlo (append(Rows, Vs), Vs ins 1..9). Le estamos diciendo a Prolog, que guarde todas las filas en una única variable con nombre Vs y luego acote todas esas variables con posibles valores entre 1 y 9. Con la estructura de datos creado ya podemos resolver el problema.
 
