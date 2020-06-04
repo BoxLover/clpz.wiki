@@ -110,7 +110,7 @@ Un conjunto de resitriccines y variables con unos dominios asociados se llama(gl
 Para garantizar la mayor consistencia, la función all_distinct() debe tener una mayor coste de propagación. Sin embargo, si las soluciones están relativamente dispersas, la poda adicional de all_distinct puede ayudar podando de forma efectiva zonas irrelevantes del espacio de búsqueda. Por otro lado, all_different presenta un mayor coste. Esto hace que sea prefirible usar all_distinct ya que suele ser lo suficientemente rápido y es preferible debido a una propagación mayor.
 
 # **Sudoku**
-Un sodoku tradicional tiene cuadrículas de 3x3 combinadas para formar una cuadrícula mayor de 9x9. En cada una de las posiciones del sudoku se puede representar un número del 1 al 9. Con la condición de que en una cuadríacula de 3x3 no puede haber ningún valor repetido y a su vez, en la fila y en la columna en la que se encuentra dicho número no se puede repetir. Por lo tanto, cuando colocamos un valor en el problema se crea una restricción que se pueded propagar. Prolog trabaja muy bien con este tipo de problemas. Creamos la función sudoku.
+Un sudoku tradicional tiene cuadrículas de 3x3 combinadas para formar una cuadrícula mayor de 9x9. En cada una de las posiciones del sudoku se puede representar un número del 1 al 9. Con la condición de que en una cuadríacula de 3x3 no puede haber ningún valor repetido y a su vez, en la fila y en la columna en la que se encuentra dicho número no se puede repetir. Por lo tanto, cuando colocamos un valor en el problema se crea una restricción que se pueded propagar. Prolog trabaja muy bien con este tipo de problemas. Creamos la función sudoku.
 
 ### Función sudoku
 
