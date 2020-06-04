@@ -112,7 +112,7 @@ Para garantizar la mayor consistencia, la función all_distinct() debe tener una
 # **Sudoku**
 Un sudoku tradicional tiene cuadrículas de 3x3 combinadas para formar una cuadrícula mayor de 9x9. En cada una de las posiciones del sudoku se puede representar un número del 1 al 9. Con la condición de que en una cuadríacula de 3x3 no puede haber ningún valor repetido y a su vez, en la fila y en la columna en la que se encuentra dicho número no se puede repetir. Por lo tanto, cuando colocamos un valor en el problema se crea una restricción que se pueded propagar. Prolog trabaja muy bien con este tipo de problemas. Creamos la función sudoku.
 
-### Función sudoku
+## Función sudoku
 
 Es cierto si todas las filas, columnas y matrices 3x3 que conforman un sudoku unifican con una lista de valores distintos por separado
 
